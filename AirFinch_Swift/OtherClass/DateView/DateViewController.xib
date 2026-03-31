@@ -1,0 +1,116 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.XIB" version="3.0" toolsVersion="15505" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES">
+    <device id="retina6_1" orientation="portrait" appearance="light"/>
+    <dependencies>
+        <deployment identifier="iOS"/>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="15509"/>
+        <capability name="Named colors" minToolsVersion="9.0"/>
+        <capability name="Safe area layout guides" minToolsVersion="9.0"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <objects>
+        <placeholder placeholderIdentifier="IBFilesOwner" id="-1" userLabel="File's Owner" customClass="DateViewController" customModule="AirFinch" customModuleProvider="target">
+            <connections>
+                <outlet property="chooseButton" destination="s9W-gI-gCd" id="Thc-Wr-ddN"/>
+                <outlet property="collectionView" destination="NH1-GD-n5E" id="cAM-JB-JKN"/>
+                <outlet property="endtimeLabel" destination="5S6-EQ-B9n" id="Lqf-Zf-NR7"/>
+                <outlet property="startTimeLabel" destination="cSQ-dY-CLv" id="QdR-ZY-dKQ"/>
+                <outlet property="view" destination="i5M-Pr-FkT" id="sfx-zR-JGt"/>
+            </connections>
+        </placeholder>
+        <placeholder placeholderIdentifier="IBFirstResponder" id="-2" customClass="UIResponder"/>
+        <view clearsContextBeforeDrawing="NO" contentMode="scaleToFill" id="i5M-Pr-FkT">
+            <rect key="frame" x="0.0" y="0.0" width="414" height="896"/>
+            <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+            <subviews>
+                <stackView opaque="NO" contentMode="scaleToFill" axis="vertical" alignment="top" spacing="30" translatesAutoresizingMaskIntoConstraints="NO" id="40E-j4-SRg">
+                    <rect key="frame" x="15" y="49" width="384" height="360"/>
+                    <subviews>
+                        <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="bZe-gY-b2d">
+                            <rect key="frame" x="0.0" y="0.0" width="25" height="25"/>
+                            <constraints>
+                                <constraint firstAttribute="width" constant="25" id="SoC-bs-ban"/>
+                                <constraint firstAttribute="height" constant="25" id="Zdf-ce-nXp"/>
+                            </constraints>
+                            <inset key="imageEdgeInsets" minX="3" minY="3" maxX="3" maxY="3"/>
+                            <state key="normal" image="close_thin.png"/>
+                            <connections>
+                                <action selector="closeButtonAct:" destination="-1" eventType="touchUpInside" id="D6K-le-h5G"/>
+                            </connections>
+                        </button>
+                        <stackView opaque="NO" contentMode="scaleToFill" distribution="equalSpacing" spacing="15" translatesAutoresizingMaskIntoConstraints="NO" id="2DL-rd-QkI">
+                            <rect key="frame" x="0.0" y="55" width="384" height="75"/>
+                            <subviews>
+                                <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Start Time" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="cSQ-dY-CLv">
+                                    <rect key="frame" x="0.0" y="0.0" width="80" height="75"/>
+                                    <fontDescription key="fontDescription" type="system" pointSize="17"/>
+                                    <nil key="textColor"/>
+                                    <nil key="highlightedColor"/>
+                                </label>
+                                <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleToFill" horizontalHuggingPriority="251" verticalHuggingPriority="251" image="slashline" translatesAutoresizingMaskIntoConstraints="NO" id="9IF-so-N9m">
+                                    <rect key="frame" x="171" y="0.0" width="50" height="75"/>
+                                    <color key="tintColor" name="divider"/>
+                                    <constraints>
+                                        <constraint firstAttribute="width" constant="50" id="tP1-Zo-pbF"/>
+                                        <constraint firstAttribute="height" constant="75" id="xmq-2e-lsM"/>
+                                    </constraints>
+                                </imageView>
+                                <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="End Time" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="5S6-EQ-B9n">
+                                    <rect key="frame" x="312" y="0.0" width="72" height="75"/>
+                                    <fontDescription key="fontDescription" type="system" pointSize="17"/>
+                                    <nil key="textColor"/>
+                                    <nil key="highlightedColor"/>
+                                </label>
+                            </subviews>
+                        </stackView>
+                        <collectionView clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="scaleToFill" placeholderIntrinsicWidth="384" placeholderIntrinsicHeight="200" scrollEnabled="NO" dataMode="none" translatesAutoresizingMaskIntoConstraints="NO" id="NH1-GD-n5E">
+                            <rect key="frame" x="0.0" y="160" width="384" height="200"/>
+                            <color key="backgroundColor" systemColor="systemBackgroundColor" cocoaTouchSystemColor="whiteColor"/>
+                            <collectionViewFlowLayout key="collectionViewLayout" minimumLineSpacing="10" minimumInteritemSpacing="10" id="tRU-vT-c08">
+                                <size key="itemSize" width="50" height="50"/>
+                                <size key="headerReferenceSize" width="0.0" height="0.0"/>
+                                <size key="footerReferenceSize" width="0.0" height="0.0"/>
+                                <inset key="sectionInset" minX="0.0" minY="0.0" maxX="0.0" maxY="0.0"/>
+                            </collectionViewFlowLayout>
+                            <connections>
+                                <outlet property="dataSource" destination="-1" id="Qqh-37-mAg"/>
+                                <outlet property="delegate" destination="-1" id="gsW-Mk-jD9"/>
+                            </connections>
+                        </collectionView>
+                    </subviews>
+                    <constraints>
+                        <constraint firstItem="NH1-GD-n5E" firstAttribute="leading" secondItem="40E-j4-SRg" secondAttribute="leading" id="3wN-p7-I3s"/>
+                        <constraint firstAttribute="trailing" secondItem="2DL-rd-QkI" secondAttribute="trailing" id="BLa-zJ-bQw"/>
+                        <constraint firstAttribute="trailing" secondItem="NH1-GD-n5E" secondAttribute="trailing" id="Jle-GV-fqt"/>
+                        <constraint firstItem="2DL-rd-QkI" firstAttribute="leading" secondItem="40E-j4-SRg" secondAttribute="leading" id="trH-IT-w02"/>
+                    </constraints>
+                </stackView>
+                <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="roundedRect" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="s9W-gI-gCd">
+                    <rect key="frame" x="346" y="817" width="53" height="30"/>
+                    <state key="normal" title="Choose"/>
+                    <connections>
+                        <action selector="chooseButtonAct:" destination="-1" eventType="touchUpInside" id="gbq-Ql-ckP"/>
+                    </connections>
+                </button>
+            </subviews>
+            <color key="backgroundColor" red="1" green="1" blue="1" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+            <constraints>
+                <constraint firstItem="fnl-2z-Ty3" firstAttribute="trailing" secondItem="s9W-gI-gCd" secondAttribute="trailing" constant="15" id="0gI-Q7-aNe"/>
+                <constraint firstItem="fnl-2z-Ty3" firstAttribute="bottom" secondItem="s9W-gI-gCd" secondAttribute="bottom" constant="15" id="6Ty-Vt-pXA"/>
+                <constraint firstItem="fnl-2z-Ty3" firstAttribute="bottom" relation="greaterThanOrEqual" secondItem="40E-j4-SRg" secondAttribute="bottom" constant="15" id="kH4-N7-FMy"/>
+                <constraint firstItem="fnl-2z-Ty3" firstAttribute="trailing" secondItem="40E-j4-SRg" secondAttribute="trailing" constant="15" id="l0l-ET-H3O"/>
+                <constraint firstItem="40E-j4-SRg" firstAttribute="top" secondItem="fnl-2z-Ty3" secondAttribute="top" constant="5" id="rJF-ka-ea0"/>
+                <constraint firstItem="40E-j4-SRg" firstAttribute="leading" secondItem="fnl-2z-Ty3" secondAttribute="leading" constant="15" id="y9X-5o-IGV"/>
+            </constraints>
+            <viewLayoutGuide key="safeArea" id="fnl-2z-Ty3"/>
+            <point key="canvasLocation" x="141" y="128"/>
+        </view>
+    </objects>
+    <resources>
+        <image name="close_thin.png" width="64" height="64"/>
+        <image name="slashline" width="100" height="100"/>
+        <namedColor name="divider">
+            <color red="0.88200002908706665" green="0.88200002908706665" blue="0.88200002908706665" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+        </namedColor>
+    </resources>
+</document>

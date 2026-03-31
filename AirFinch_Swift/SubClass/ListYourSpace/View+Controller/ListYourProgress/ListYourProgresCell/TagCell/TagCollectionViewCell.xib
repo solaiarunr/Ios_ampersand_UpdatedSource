@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.XIB" version="3.0" toolsVersion="15505" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES">
+    <device id="retina6_1" orientation="portrait" appearance="light"/>
+    <dependencies>
+        <deployment identifier="iOS"/>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="15509"/>
+        <capability name="Safe area layout guides" minToolsVersion="9.0"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <objects>
+        <placeholder placeholderIdentifier="IBFilesOwner" id="-1" userLabel="File's Owner"/>
+        <placeholder placeholderIdentifier="IBFirstResponder" id="-2" customClass="UIResponder"/>
+        <collectionViewCell opaque="NO" clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="center" id="gTV-IL-0wX" customClass="TagCollectionViewCell" customModule="AirFinch" customModuleProvider="target">
+            <rect key="frame" x="0.0" y="0.0" width="212" height="50"/>
+            <autoresizingMask key="autoresizingMask"/>
+            <view key="contentView" opaque="NO" clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="center">
+                <rect key="frame" x="0.0" y="0.0" width="212" height="50"/>
+                <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+                <subviews>
+                    <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Label" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="VSa-TQ-kOF">
+                        <rect key="frame" x="15" y="5" width="157" height="40"/>
+                        <fontDescription key="fontDescription" type="system" pointSize="17"/>
+                        <nil key="textColor"/>
+                        <nil key="highlightedColor"/>
+                    </label>
+                    <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="e9v-2X-tbL">
+                        <rect key="frame" x="177" y="15" width="20" height="20"/>
+                        <constraints>
+                            <constraint firstAttribute="height" constant="20" id="GzO-8O-cvj"/>
+                            <constraint firstAttribute="width" constant="20" id="LdZ-fY-5Z5"/>
+                        </constraints>
+                        <inset key="imageEdgeInsets" minX="5" minY="5" maxX="5" maxY="5"/>
+                        <state key="normal" image="close"/>
+                    </button>
+                </subviews>
+            </view>
+            <constraints>
+                <constraint firstItem="VSa-TQ-kOF" firstAttribute="top" secondItem="gTV-IL-0wX" secondAttribute="top" constant="5" id="8YP-8s-0C9"/>
+                <constraint firstItem="e9v-2X-tbL" firstAttribute="centerY" secondItem="VSa-TQ-kOF" secondAttribute="centerY" id="Hwk-HT-uUp"/>
+                <constraint firstItem="VSa-TQ-kOF" firstAttribute="leading" secondItem="gTV-IL-0wX" secondAttribute="leading" constant="15" id="JwB-qy-cCK"/>
+                <constraint firstItem="e9v-2X-tbL" firstAttribute="leading" secondItem="VSa-TQ-kOF" secondAttribute="trailing" constant="5" id="Lrl-lL-KKW"/>
+                <constraint firstAttribute="bottom" secondItem="VSa-TQ-kOF" secondAttribute="bottom" constant="5" id="MJN-hk-7DY"/>
+                <constraint firstAttribute="trailing" secondItem="e9v-2X-tbL" secondAttribute="trailing" constant="15" id="hT5-Th-HK2"/>
+            </constraints>
+            <viewLayoutGuide key="safeArea" id="ZTg-uK-7eu"/>
+            <size key="customSize" width="212" height="50"/>
+            <connections>
+                <outlet property="closeButton" destination="e9v-2X-tbL" id="6vg-wP-6G6"/>
+                <outlet property="titleLabel" destination="VSa-TQ-kOF" id="xxN-iU-8O7"/>
+            </connections>
+            <point key="canvasLocation" x="257.97101449275362" y="94.419642857142847"/>
+        </collectionViewCell>
+    </objects>
+    <resources>
+        <image name="close" width="64" height="64"/>
+    </resources>
+</document>

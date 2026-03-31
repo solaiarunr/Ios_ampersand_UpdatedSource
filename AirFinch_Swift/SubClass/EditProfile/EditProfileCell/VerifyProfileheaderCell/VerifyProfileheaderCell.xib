@@ -1,0 +1,112 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.XIB" version="3.0" toolsVersion="21507" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES">
+    <device id="retina6_12" orientation="portrait" appearance="light"/>
+    <dependencies>
+        <deployment identifier="iOS"/>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="21505"/>
+        <capability name="Named colors" minToolsVersion="9.0"/>
+        <capability name="Safe area layout guides" minToolsVersion="9.0"/>
+        <capability name="System colors in document resources" minToolsVersion="11.0"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <objects>
+        <placeholder placeholderIdentifier="IBFilesOwner" id="-1" userLabel="File's Owner"/>
+        <placeholder placeholderIdentifier="IBFirstResponder" id="-2" customClass="UIResponder"/>
+        <tableViewCell contentMode="scaleToFill" selectionStyle="default" indentationWidth="10" id="KGk-i7-Jjw" customClass="VerifyProfileheaderCell" customModule="ampersand" customModuleProvider="target">
+            <rect key="frame" x="0.0" y="0.0" width="320" height="350"/>
+            <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+            <tableViewCellContentView key="contentView" opaque="NO" clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="center" tableViewCell="KGk-i7-Jjw" id="H2p-sc-9uM">
+                <rect key="frame" x="0.0" y="0.0" width="320" height="350"/>
+                <autoresizingMask key="autoresizingMask"/>
+                <subviews>
+                    <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="oUY-Hf-Pjw">
+                        <rect key="frame" x="10" y="10" width="300" height="329"/>
+                        <subviews>
+                            <stackView opaque="NO" contentMode="scaleToFill" axis="vertical" spacing="10" translatesAutoresizingMaskIntoConstraints="NO" id="yml-Dt-SmN">
+                                <rect key="frame" x="0.0" y="0.0" width="300" height="329"/>
+                                <subviews>
+                                    <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Label" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="nyz-aC-RGo">
+                                        <rect key="frame" x="0.0" y="0.0" width="300" height="30"/>
+                                        <constraints>
+                                            <constraint firstAttribute="height" constant="30" id="K9a-eu-sqo"/>
+                                        </constraints>
+                                        <fontDescription key="fontDescription" type="system" pointSize="17"/>
+                                        <nil key="textColor"/>
+                                        <nil key="highlightedColor"/>
+                                    </label>
+                                    <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" verticalCompressionResistancePriority="749" text="Verified profiles prevent fraud and foster trust between Borrowers and Lenders" textAlignment="natural" lineBreakMode="tailTruncation" numberOfLines="0" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="qjS-8K-5ll">
+                                        <rect key="frame" x="0.0" y="40" width="300" height="61"/>
+                                        <constraints>
+                                            <constraint firstAttribute="height" relation="greaterThanOrEqual" constant="30" id="HaT-M2-KIH"/>
+                                        </constraints>
+                                        <fontDescription key="fontDescription" type="system" pointSize="17"/>
+                                        <nil key="textColor"/>
+                                        <nil key="highlightedColor"/>
+                                    </label>
+                                    <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" textAlignment="natural" lineBreakMode="tailTruncation" numberOfLines="0" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="dQL-hK-OSo">
+                                        <rect key="frame" x="0.0" y="111" width="300" height="178"/>
+                                        <constraints>
+                                            <constraint firstAttribute="height" relation="greaterThanOrEqual" constant="30" id="p4y-ba-PdS"/>
+                                        </constraints>
+                                        <string key="text">As Borrower, this allows the lenders to approves your reservation faster. As Lender, this allow you to claim for Ampersand Lender Guarantee in case of damaged or lost item</string>
+                                        <fontDescription key="fontDescription" type="system" pointSize="17"/>
+                                        <nil key="textColor"/>
+                                        <nil key="highlightedColor"/>
+                                    </label>
+                                    <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Label" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="vzK-Xp-Ltm">
+                                        <rect key="frame" x="0.0" y="299" width="300" height="30"/>
+                                        <constraints>
+                                            <constraint firstAttribute="height" constant="30" id="zdu-H2-jne"/>
+                                        </constraints>
+                                        <fontDescription key="fontDescription" type="system" pointSize="17"/>
+                                        <nil key="textColor"/>
+                                        <nil key="highlightedColor"/>
+                                    </label>
+                                </subviews>
+                            </stackView>
+                        </subviews>
+                        <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                        <constraints>
+                            <constraint firstAttribute="trailing" secondItem="yml-Dt-SmN" secondAttribute="trailing" id="FkZ-HR-cVe"/>
+                            <constraint firstItem="yml-Dt-SmN" firstAttribute="top" secondItem="oUY-Hf-Pjw" secondAttribute="top" id="cUu-Bb-sj5"/>
+                            <constraint firstItem="yml-Dt-SmN" firstAttribute="leading" secondItem="oUY-Hf-Pjw" secondAttribute="leading" id="hvc-09-fdb"/>
+                            <constraint firstAttribute="bottom" secondItem="yml-Dt-SmN" secondAttribute="bottom" id="v00-O5-6Di"/>
+                        </constraints>
+                    </view>
+                    <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="tHV-Wc-YSi">
+                        <rect key="frame" x="10" y="344" width="300" height="1"/>
+                        <color key="backgroundColor" name="lineColor"/>
+                        <constraints>
+                            <constraint firstAttribute="height" constant="1" id="gOI-tf-32U"/>
+                        </constraints>
+                    </view>
+                </subviews>
+                <constraints>
+                    <constraint firstItem="oUY-Hf-Pjw" firstAttribute="top" secondItem="H2p-sc-9uM" secondAttribute="top" constant="10" id="1ma-Tn-ZJS"/>
+                    <constraint firstAttribute="trailing" secondItem="oUY-Hf-Pjw" secondAttribute="trailing" constant="10" id="26m-7z-SCa"/>
+                    <constraint firstItem="tHV-Wc-YSi" firstAttribute="top" secondItem="oUY-Hf-Pjw" secondAttribute="bottom" constant="5" id="3aa-Bj-vdE"/>
+                    <constraint firstAttribute="trailing" secondItem="tHV-Wc-YSi" secondAttribute="trailing" constant="10" id="DTX-ks-FPn"/>
+                    <constraint firstAttribute="bottom" secondItem="tHV-Wc-YSi" secondAttribute="bottom" constant="5" id="J9c-7z-3VN"/>
+                    <constraint firstItem="oUY-Hf-Pjw" firstAttribute="leading" secondItem="H2p-sc-9uM" secondAttribute="leading" constant="10" id="X7r-bd-0uH"/>
+                    <constraint firstItem="tHV-Wc-YSi" firstAttribute="leading" secondItem="H2p-sc-9uM" secondAttribute="leading" constant="10" id="fj4-sm-RSz"/>
+                </constraints>
+            </tableViewCellContentView>
+            <viewLayoutGuide key="safeArea" id="njF-e1-oar"/>
+            <connections>
+                <outlet property="headerLbl1" destination="nyz-aC-RGo" id="DH0-T3-eUh"/>
+                <outlet property="headerLbl2" destination="qjS-8K-5ll" id="AFZ-l4-h4z"/>
+                <outlet property="headerLbl3" destination="dQL-hK-OSo" id="PuT-kD-Xc8"/>
+                <outlet property="statusLbl" destination="vzK-Xp-Ltm" id="2A5-RS-0mX"/>
+            </connections>
+            <point key="canvasLocation" x="-47" y="20"/>
+        </tableViewCell>
+    </objects>
+    <resources>
+        <namedColor name="lineColor">
+            <color red="0.88235294117647056" green="0.88235294117647056" blue="0.88235294117647056" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+        </namedColor>
+        <systemColor name="systemBackgroundColor">
+            <color white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+        </systemColor>
+    </resources>
+</document>

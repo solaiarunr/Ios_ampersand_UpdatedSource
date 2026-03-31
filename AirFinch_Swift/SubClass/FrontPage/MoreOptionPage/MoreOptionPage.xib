@@ -1,0 +1,105 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.XIB" version="3.0" toolsVersion="19455" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES">
+    <device id="retina4_7" orientation="portrait" appearance="light"/>
+    <dependencies>
+        <deployment identifier="iOS"/>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="19454"/>
+        <capability name="Named colors" minToolsVersion="9.0"/>
+        <capability name="Safe area layout guides" minToolsVersion="9.0"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <objects>
+        <placeholder placeholderIdentifier="IBFilesOwner" id="-1" userLabel="File's Owner" customClass="MoreOptionPage" customModule="AirFinch" customModuleProvider="target">
+            <connections>
+                <outlet property="CreateBtn" destination="QW0-2I-JF1" id="POT-vp-RYa"/>
+                <outlet property="GmailBtn" destination="SD8-If-mId" id="QG6-MI-RrH"/>
+                <outlet property="appleLoginButton" destination="bNU-sy-tgO" id="tfG-mD-nWL"/>
+                <outlet property="facebookBtn" destination="mrU-zM-TBx" id="wl2-2E-f0E"/>
+                <outlet property="mobileBtn" destination="Nzh-dv-qWQ" id="UwR-2y-AM5"/>
+                <outlet property="view" destination="i5M-Pr-FkT" id="sfx-zR-JGt"/>
+            </connections>
+        </placeholder>
+        <placeholder placeholderIdentifier="IBFirstResponder" id="-2" customClass="UIResponder"/>
+        <view clearsContextBeforeDrawing="NO" contentMode="scaleToFill" id="i5M-Pr-FkT">
+            <rect key="frame" x="0.0" y="0.0" width="375" height="667"/>
+            <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+            <subviews>
+                <stackView opaque="NO" contentMode="scaleToFill" axis="vertical" spacing="15" translatesAutoresizingMaskIntoConstraints="NO" id="TtL-bi-Qo8">
+                    <rect key="frame" x="20" y="178.5" width="335" height="310"/>
+                    <subviews>
+                        <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="mrU-zM-TBx">
+                            <rect key="frame" x="0.0" y="0.0" width="335" height="50"/>
+                            <constraints>
+                                <constraint firstAttribute="height" constant="50" id="IJM-qf-QW7"/>
+                            </constraints>
+                            <state key="normal" title="Button"/>
+                            <connections>
+                                <action selector="facebookBtnTapped:" destination="-1" eventType="touchUpInside" id="8Ee-wv-nVC"/>
+                            </connections>
+                        </button>
+                        <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="SD8-If-mId">
+                            <rect key="frame" x="0.0" y="65" width="335" height="50"/>
+                            <constraints>
+                                <constraint firstAttribute="height" constant="50" id="9Wh-rx-vkY"/>
+                            </constraints>
+                            <state key="normal" title="Button"/>
+                            <connections>
+                                <action selector="googleBtnTapped:" destination="-1" eventType="touchUpInside" id="1lt-Zo-Sfz"/>
+                            </connections>
+                        </button>
+                        <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="bNU-sy-tgO">
+                            <rect key="frame" x="0.0" y="130" width="335" height="50"/>
+                            <constraints>
+                                <constraint firstAttribute="height" constant="50" id="E7p-ll-N26"/>
+                            </constraints>
+                            <state key="normal" title=""/>
+                            <connections>
+                                <action selector="appleLoginButtonAct:" destination="-1" eventType="touchUpInside" id="haD-6V-DFX"/>
+                            </connections>
+                        </button>
+                        <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="Nzh-dv-qWQ">
+                            <rect key="frame" x="0.0" y="195" width="335" height="50"/>
+                            <color key="backgroundColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                            <constraints>
+                                <constraint firstAttribute="height" constant="50" id="Nvn-RU-e3v"/>
+                            </constraints>
+                            <fontDescription key="fontDescription" type="system" pointSize="19"/>
+                            <inset key="imageEdgeInsets" minX="0.0" minY="0.0" maxX="2.2250738585072014e-308" maxY="0.0"/>
+                            <state key="normal">
+                                <color key="titleColor" name="accent"/>
+                            </state>
+                            <connections>
+                                <action selector="mobileBtnTapped:" destination="-1" eventType="touchUpInside" id="A98-K8-bl3"/>
+                            </connections>
+                        </button>
+                        <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="QW0-2I-JF1">
+                            <rect key="frame" x="0.0" y="260" width="335" height="50"/>
+                            <constraints>
+                                <constraint firstAttribute="height" constant="50" id="h4E-YS-MJT"/>
+                            </constraints>
+                            <state key="normal" title="Button"/>
+                            <connections>
+                                <action selector="createAccountBtnTapped:" destination="-1" eventType="touchUpInside" id="UJD-3c-AP5"/>
+                            </connections>
+                        </button>
+                    </subviews>
+                </stackView>
+            </subviews>
+            <viewLayoutGuide key="safeArea" id="fnl-2z-Ty3"/>
+            <color key="backgroundColor" red="1" green="1" blue="1" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+            <constraints>
+                <constraint firstItem="fnl-2z-Ty3" firstAttribute="trailing" secondItem="TtL-bi-Qo8" secondAttribute="trailing" constant="20" id="6aj-t7-T2T"/>
+                <constraint firstItem="TtL-bi-Qo8" firstAttribute="leading" secondItem="fnl-2z-Ty3" secondAttribute="leading" constant="20" id="8Y7-Re-JFR"/>
+                <constraint firstItem="TtL-bi-Qo8" firstAttribute="centerY" secondItem="fnl-2z-Ty3" secondAttribute="centerY" id="UkD-5Z-MmF"/>
+                <constraint firstItem="fnl-2z-Ty3" firstAttribute="bottom" relation="greaterThanOrEqual" secondItem="TtL-bi-Qo8" secondAttribute="bottom" constant="25" id="tgJ-ND-wkz"/>
+                <constraint firstItem="TtL-bi-Qo8" firstAttribute="top" relation="greaterThanOrEqual" secondItem="fnl-2z-Ty3" secondAttribute="top" constant="25" id="x1t-PU-xwT"/>
+            </constraints>
+            <point key="canvasLocation" x="84" y="39"/>
+        </view>
+    </objects>
+    <resources>
+        <namedColor name="accent">
+            <color red="0.0" green="0.48627450980392156" blue="0.54509803921568623" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+        </namedColor>
+    </resources>
+</document>

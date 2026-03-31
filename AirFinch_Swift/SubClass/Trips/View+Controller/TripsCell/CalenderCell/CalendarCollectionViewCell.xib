@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.XIB" version="3.0" toolsVersion="15505" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES">
+    <device id="retina6_1" orientation="portrait" appearance="light"/>
+    <dependencies>
+        <deployment identifier="iOS"/>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="15509"/>
+        <capability name="Safe area layout guides" minToolsVersion="9.0"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <objects>
+        <placeholder placeholderIdentifier="IBFilesOwner" id="-1" userLabel="File's Owner"/>
+        <placeholder placeholderIdentifier="IBFirstResponder" id="-2" customClass="UIResponder"/>
+        <collectionViewCell opaque="NO" clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="center" id="gTV-IL-0wX" customClass="CalendarCollectionViewCell" customModule="AirFinch" customModuleProvider="target">
+            <rect key="frame" x="0.0" y="0.0" width="263" height="272"/>
+            <autoresizingMask key="autoresizingMask"/>
+            <view key="contentView" opaque="NO" clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="center">
+                <rect key="frame" x="0.0" y="0.0" width="263" height="272"/>
+                <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+                <subviews>
+                    <stackView opaque="NO" contentMode="scaleToFill" ambiguous="YES" axis="vertical" alignment="center" spacing="10" translatesAutoresizingMaskIntoConstraints="NO" id="AyG-WK-aPd">
+                        <rect key="frame" x="-6" y="8" width="263" height="272"/>
+                        <subviews>
+                            <collectionView clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="scaleToFill" scrollEnabled="NO" dataMode="none" translatesAutoresizingMaskIntoConstraints="NO" id="Grb-vJ-sNE">
+                                <rect key="frame" x="0.0" y="0.0" width="263" height="232"/>
+                                <color key="backgroundColor" systemColor="systemBackgroundColor" cocoaTouchSystemColor="whiteColor"/>
+                                <collectionViewFlowLayout key="collectionViewLayout" minimumLineSpacing="0.0" minimumInteritemSpacing="0.0" id="HOp-OP-fmI">
+                                    <size key="itemSize" width="50" height="50"/>
+                                    <size key="headerReferenceSize" width="0.0" height="0.0"/>
+                                    <size key="footerReferenceSize" width="0.0" height="0.0"/>
+                                    <inset key="sectionInset" minX="0.0" minY="0.0" maxX="0.0" maxY="0.0"/>
+                                </collectionViewFlowLayout>
+                            </collectionView>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Label" textAlignment="natural" lineBreakMode="tailTruncation" numberOfLines="2" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="2qk-zr-JcS">
+                                <rect key="frame" x="5" y="242" width="253" height="30"/>
+                                <constraints>
+                                    <constraint firstAttribute="height" relation="greaterThanOrEqual" constant="30" id="R1P-Ju-7Lx"/>
+                                </constraints>
+                                <fontDescription key="fontDescription" type="system" pointSize="17"/>
+                                <nil key="textColor"/>
+                                <nil key="highlightedColor"/>
+                            </label>
+                        </subviews>
+                        <constraints>
+                            <constraint firstAttribute="trailing" secondItem="2qk-zr-JcS" secondAttribute="trailing" constant="5" id="6MI-K3-Gmj"/>
+                            <constraint firstItem="Grb-vJ-sNE" firstAttribute="leading" secondItem="AyG-WK-aPd" secondAttribute="leading" id="R9t-b8-SmE"/>
+                            <constraint firstAttribute="trailing" secondItem="Grb-vJ-sNE" secondAttribute="trailing" id="ZrO-gy-UVo"/>
+                            <constraint firstItem="2qk-zr-JcS" firstAttribute="leading" secondItem="AyG-WK-aPd" secondAttribute="leading" constant="5" id="tZa-ry-vy9"/>
+                        </constraints>
+                    </stackView>
+                </subviews>
+            </view>
+            <constraints>
+                <constraint firstItem="AyG-WK-aPd" firstAttribute="leading" secondItem="gTV-IL-0wX" secondAttribute="leading" id="3dd-M0-Wqx"/>
+                <constraint firstAttribute="trailing" secondItem="AyG-WK-aPd" secondAttribute="trailing" id="caY-ta-AM2"/>
+                <constraint firstAttribute="bottom" secondItem="AyG-WK-aPd" secondAttribute="bottom" id="pAH-x3-V0a"/>
+                <constraint firstItem="AyG-WK-aPd" firstAttribute="top" secondItem="gTV-IL-0wX" secondAttribute="top" id="tfZ-Y8-CCe"/>
+            </constraints>
+            <viewLayoutGuide key="safeArea" id="ZTg-uK-7eu"/>
+            <size key="customSize" width="263" height="272"/>
+            <connections>
+                <outlet property="collectionView" destination="Grb-vJ-sNE" id="Oj2-6T-FbP"/>
+                <outlet property="listNameLabel" destination="2qk-zr-JcS" id="fKg-jy-kpO"/>
+            </connections>
+            <point key="canvasLocation" x="294.92753623188406" y="196.875"/>
+        </collectionViewCell>
+    </objects>
+</document>
